@@ -1,13 +1,16 @@
 # Matchmaker Requirements and Specification Document
 
+## Document Revision History
+_Rev. 1.0 2019-10-05 - initial version_
+
 ## Project Abstract
- &nbsp; Grouping service for random people to gather together. People can meet others using this service and do activities together. Sometimes, we have to find random people. This can happen voluntarily for some people and in some cases, we have to meet random people for our own different reasons such as a lack of people who are available. This service fits well for those users. Users can create a “Match” so that they can find people to do activities together and also users can participate in some Matches which are already made. This service also recommends some activities that would match well with the users using preset and ML-based recommendations.  
- &nbsp; After the Match is made, they can talk to each other in chat rooms. Hosts can send notices for the participants or edit their dates or places. Participants get this information through notifications. When some look odd, participants can report them and moderators including the hosts can kick and block them out. Also, after the users actually meet, they evaluate each other or also report some odd users. Since this is about people, this can potentially have commercial possibilities when this service becomes finally released in the world.
+ &nbsp; Grouping service for random people to gather together. People can meet others using this service and do activities together. Sometimes, we have to find random people. This can happen voluntarily for some people and in some cases, we have to meet random people for different reasons such as a lack of available people. This service fits well for those users. Users can create a “Match” so that they can find people to do activities together and also users can participate in some Matches which are already made. This service also recommends some activities that would match well with the users using preset and ML-based recommendations.  
+ &nbsp; After the Match is made, they can talk to each other in chat rooms. Hosts can send notices for the participants or edit their dates or places. Participants get this information through notifications. When some look odd, participants can report them and moderators including the hosts can kick and block them out. Also, after the users meet, they evaluate each other or also report some odd users. Since this is about people, this can potentially have commercial possibilities when this service becomes finally released in the world.
 
 ***
 
 ## Customer
- &nbsp; Normal people who are not usually busy, would need some people to spend time with but give up because it’s time-consuming and needs extra effort to become close to each other. Also, common thoughts would define these kinds of gatherings as insincere things to do. However, sometimes, we have this desire to meet random people or at least, when you need anyone to do the activity together but don’t have people who are available, sometimes this is quite needed. Traditional ways of getting people are not intuitive, and sometimes requires much more time. This service would be the solution and eventually become everyone’s life.  
+ &nbsp; Normal people who are not usually busy, would need some people to spend time with but give up because it’s time-consuming and needs extra effort to become close to each other. Also, common thoughts would define these kinds of gatherings as insincere things to do. However, sometimes, we have this desire to meet random people or at least, when you need anyone to do the activity together but don’t have available people, sometimes this is quite needed. Traditional ways of getting people are not intuitive, and sometimes requires much more time. This service would be the solution and eventually become everyone’s life.  
  &nbsp; So generally, all the people, though this service might focus on young people who are actively participating in new activities, are our general customers except those who are not familiar with internet services. They can find someone at least once in a lifetime, a person to do something together. Elderly people can also find someone to play traditional games together. However, our general customers are some young people who are passionate about trying new activities with new people. They would be willing to make a new Match and participate in the new Match.
 
 ***
@@ -32,7 +35,7 @@
   5. And the user is redirected to the main page
 * Exceptions:
   * When the user doesn't fill out all required fields, or he fills out some fields with invalid inputs.
-  * Then the user sees invalid input boxes highlighted with a red border and the message that say the input values are wrong and need to be fixed accordingly.
+  * Then the user sees invalid input boxes highlighted with a red border and the message that says the input values are wrong and need to be fixed accordingly.
 
 ### Login
 * Scenario: A user wants to log in to get access to services for registered users
@@ -68,7 +71,7 @@
 * Scenario: A user wants to host a Match
 * Acceptance Test:
   1. Given the user is logged in
-  2. When the user clicks 'Create New' button in home page or search page
+  2. When the user clicks 'Create New' button on the home page or search page
   3. Then the user is redirected to 'Create Matching' page
   4. When the user fills out the form
   5. And the user clicks 'Create' button
@@ -105,7 +108,7 @@
   4. Then the user gets the result
 * Exceptions:
   * When the user input nothing
-  * Then the user sees all matchings.
+  * Then the user sees all matches.
 
 ### Chat
 * Scenario: A user wants to chat with other attendees of the Match.
@@ -132,11 +135,11 @@
 * Acceptance Test:
   1. Given the user is on the Chatroom page
   2. When the user clicks malicious user
-  3. Then action list will pop up.
-  4. When the user clicks ‘Report’ button
-  5. Then ‘Report User’ window will pop up.
+  3. Then the action list will pop up.
+  4. When the user clicks the ‘Report’ button
+  5. Then the ‘Report User’ window will pop up.
   6. When the user fills report detail for the reason in the input box
-  7. And the user clicks ‘Report’ button
+  7. And the user clicks the ‘Report’ button
   8. Then the malicious user is reported.
 * Exceptions: 
   * When the user does not fill in the report detail
@@ -167,8 +170,8 @@
 * Scenario: Host posts new notice about his/her matching
 * Acceptance Test:
   1. Given the user is host of one matching
-  2. And the user is in the detail page of the matching.
-  3. When the user clicks ‘Notice’ button
+  2. And the user is on the detail page of the matching.
+  3. When the user clicks the ‘Notice’ button
   4. Then ‘Add Notice’ window will pop up
   5. When the user fills new notification in the input box
   6. And the user clicks ‘Notice’ button
