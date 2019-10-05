@@ -25,6 +25,7 @@ _Rev. 1.0 2019-10-05 - initial version_
 ***
 
 ## User Stories
+Features for the first iteration(Sprint 2).
 
 ### Sign up
 * Scenario: A user wants to create a Matchmaker account
@@ -111,7 +112,7 @@ _Rev. 1.0 2019-10-05 - initial version_
   * When the user input nothing
   * Then the user sees all matches.
 
-## Additional possible features for future iterations
+## Features for future iterations
 
 ### Chat
 * Scenario: A user wants to chat with other attendees of the Match.
