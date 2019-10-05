@@ -111,7 +111,7 @@ _Rev. 1.0 2019-10-05 - initial version_
   * When the user input nothing
   * Then the user sees all matches.
 
-### Additional possible features for future iterations
+## Additional possible features for future iterations
 
 ### Chat
 * Scenario: A user wants to chat with other attendees of the Match.
