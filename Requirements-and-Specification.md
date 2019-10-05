@@ -25,6 +25,5 @@ which your project is going to be different.)
 ***
 
 ## User Interface Requirements
-(Describes any customer user interface requirements including
-graphical user interface requirements. Here you should have
-**sketches or mockups** for the main parts of the interface.)
+![Picture1](https://user-images.githubusercontent.com/15064156/66248724-655fc880-e765-11e9-91f9-253f37e688be.png)
+![Picture2](https://user-images.githubusercontent.com/15064156/66248725-6b55a980-e765-11e9-8a0b-7837f4635737.png)
