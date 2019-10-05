@@ -25,6 +25,7 @@ _Rev. 1.0 2019-10-05 - initial version_
 ***
 
 ## User Stories
+
 ### Sign up
 * Scenario: A user wants to create a Matchmaker account
 * Acceptance Test:
@@ -110,6 +111,8 @@ _Rev. 1.0 2019-10-05 - initial version_
   * When the user input nothing
   * Then the user sees all matches.
 
+### Additional possible features for future iterations
+
 ### Chat
 * Scenario: A user wants to chat with other attendees of the Match.
 * Acceptance Test: 
@@ -150,7 +153,16 @@ _Rev. 1.0 2019-10-05 - initial version_
 * Acceptance Test:
   1. Given the user is an attendee of some Matches
   2. When the user clicks “My page” button
-  3. Then the user can see his Matches in a calendar UI
+  3. Then the user is redirected to “Profile” page
+  4. And the user can see his Matches in a calendar UI
+
+### Interest-based recommendation
+* Scenario: A user wants to get recommendations of Matches he may be interested in
+* Acceptance Test:
+  1. Given the user is on the “Profile” page
+  2.   When the user clicks “Edit Interests” button
+  3. And the user selects interests
+  4. Then the user can get recommendations based on his interests in the home page
 
 ### ML-based auto-classification
 * Scenario: A user wants an auto-classification when he creates a Match
@@ -178,8 +190,7 @@ _Rev. 1.0 2019-10-05 - initial version_
   7. Then new notification is added to matching detail page
   8. And all attendees of this matching get a notification of it.
 
-### Additional possible features
-* Features: Send a direct message
+### Send a direct message
 * Scenario: A user wants to send a message to another user 
 * Acceptance Test:
   1. Given the user is logged in
