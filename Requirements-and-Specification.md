@@ -11,14 +11,18 @@
 `(A brief description of the customer for this software, both in general (the
 population who might eventually use such a system) and specifically for
 this document (the customer(s) who informed this document).)`  
-  Normal people who are not usually busy, would need some people to spend time with but give up because it’s time-consuming and needs extra effort to become close to each other. Also, common thoughts would define these kinds of gatherings as insincere things to do. However, sometimes, we have this desire to meet random people or at least, when you need anyone to do the activity together but don’t have people who are available, sometimes this is quite needed. Traditional ways of getting people are not intuitive, and sometimes requires much more time. This service would be the solution and eventually become everyone’s life.  
+ &nbsp; Normal people who are not usually busy, would need some people to spend time with but give up because it’s time-consuming and needs extra effort to become close to each other. Also, common thoughts would define these kinds of gatherings as insincere things to do. However, sometimes, we have this desire to meet random people or at least, when you need anyone to do the activity together but don’t have people who are available, sometimes this is quite needed. Traditional ways of getting people are not intuitive, and sometimes requires much more time. This service would be the solution and eventually become everyone’s life.  
  &nbsp; So generally, all the people, though this service might focus on young people who are actively participating in new activities, are our general customers except those who are not familiar with internet services. They can find someone at least once in a lifetime, a person to do something together. Elderly people can also find someone to play traditional games together. However, our general customers are some young people who are passionate about trying new activities with new people. They would be willing to make a new Match and participate in the new Match.
 
 ***
 
 ## Competitive Landscape
-(Briefly identify the competitors in this market, and list the main ways in
-which your project is going to be different.)
+(Briefly identify the competitors in this market, and list the main ways in which your project is going to be different.)
+![Meetup logo](https://www.meetup.com/mu_static/ko-KR/logo--script.004ada05.svg)
+ &nbsp; Launched 17 years ago, Meetup has more than 35 million people using this service and 225000 groups in about 200 different countries.
+ &nbsp; However, since this service is not operated by a Korean company, activities are not adjusted to Korean users but focused on language exchange. This is quite natural considering that this is a long-run well-known service so many foreigners are using it.
+ &nbsp; We sometimes want to meet people with different motivations, plan on different activities, and Koreans tend to get attracted to specific topics.
+ &nbsp; Considering Netflix, though it’s not quite related to our service, which provides interesting additional VODs with Korean actors and actresses, there should be some efforts to dive deeply into the Koreans’ lives. So we would recommend some activities for people who are going to create new activities considering what is going on in Korea or what is popular among Koreans. Also, we would focus on users in their 20’s to make this service seem special and precious for the users. We would add features like chatting and rating people, etc, so that this service should focus on what it should do.
 
 ***
 
