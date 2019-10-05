@@ -1,7 +1,7 @@
 # Matchmaking Requirements and Specification Document
 
 ## Project Abstract
-`(A one paragraph summary (~200 words) of what the software will do.)`
+`(A one paragraph summary (~200 words) of what the software will do.)`  
   Grouping service for random people to gather together. People can meet others using this service and do activities together. Sometimes, we have to find random people. This can happen voluntarily for some people and in some cases, we have to meet random people for our own different reasons such as a lack of people who are available. This service fits well for those users. Users can create a “Match” so that they can find people to do activities together and also users can participate in some Matches which are already made. This service also recommends some activities that would match well with the users using preset and ML-based recommendations.
   After the Match is made, they can talk to each other in chat rooms. Hosts can send notices for the participants or edit their dates or places. Participants get this information through notifications. When some look odd, participants can report them and moderators including the hosts can kick and block them out. Also, after the users actually meet, they evaluate each other or also report some odd users. Since this is about people, this can potentially have commercial possibilities when this service becomes finally released in the world.
 
@@ -10,7 +10,7 @@
 ## Customer
 `(A brief description of the customer for this software, both in general (the
 population who might eventually use such a system) and specifically for
-this document (the customer(s) who informed this document).)`
+this document (the customer(s) who informed this document).)`  
   Normal people who are not usually busy, would need some people to spend time with but give up because it’s time-consuming and needs extra effort to become close to each other. Also, common thoughts would define these kinds of gatherings as insincere things to do. However, sometimes, we have this desire to meet random people or at least, when you need anyone to do the activity together but don’t have people who are available, sometimes this is quite needed. Traditional ways of getting people are not intuitive, and sometimes requires much more time. This service would be the solution and eventually become everyone’s life.
   So generally, all the people, though this service might focus on young people who are actively participating in new activities, are our general customers except those who are not familiar with internet services. They can find someone at least once in a lifetime, a person to do something together. Elderly people can also find someone to play traditional games together. However, our general customers are some young people who are passionate about trying new activities with new people. They would be willing to make a new Match and participate in the new Match.
 
