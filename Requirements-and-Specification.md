@@ -34,4 +34,4 @@ this document (the customer(s) who informed this document).)`
 
 ## User Interface Requirements
 ![Picture1](https://user-images.githubusercontent.com/15064156/66248724-655fc880-e765-11e9-91f9-253f37e688be.png)
-![Picture2](https://user-images.githubusercontent.com/15064156/66248725-6b55a980-e765-11e9-8a0b-7837f4635737.png)
+![Picture2](https://user-images.githubusercontent.com/15064156/66249753-1caf0c00-e773-11e9-86d0-4444ec5492eb.png)
