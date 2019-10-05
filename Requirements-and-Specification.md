@@ -1,4 +1,4 @@
-# Matchmaking Requirements and Specification Document
+# Matchmaker Requirements and Specification Document
 
 ## Project Abstract
 `(A one paragraph summary (~200 words) of what the software will do.)`  
