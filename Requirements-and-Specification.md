@@ -17,7 +17,7 @@ this document (the customer(s) who informed this document).)`
 ***
 
 ## Competitive Landscape
-(Briefly identify the competitors in this market, and list the main ways in which your project is going to be different.)
+`(Briefly identify the competitors in this market, and list the main ways in which your project is going to be different.)`
 ![Meetup logo](https://www.meetup.com/mu_static/ko-KR/logo--script.004ada05.svg)  
  &nbsp; Launched 17 years ago, Meetup has more than 35 million people using this service and 225000 groups in about 200 different countries.  
  &nbsp; However, since this service is not operated by a Korean company, activities are not adjusted to Korean users but focused on language exchange. This is quite natural considering that this is a long-run well-known service so many foreigners are using it.  
