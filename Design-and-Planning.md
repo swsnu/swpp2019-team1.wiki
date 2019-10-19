@@ -8,7 +8,7 @@ _Rev. 1.0 2019-10-19 - initial version_sprint2
 
 ### Model - Django
 This is django model diagram. Following diagram was drawn using the **MySQL Workbench** Program.
-![DB](https://user-images.githubusercontent.com/15064156/67137468-ea240980-f270-11e9-9da1-7fff135f3116.png)
+![ER-Diagram](https://user-images.githubusercontent.com/15064156/67137969-00819380-f278-11e9-8293-1c6874473660.png)
 
 
 ### View - React
