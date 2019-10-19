@@ -9,10 +9,14 @@ Image Here
 ### Model - Django
 This is django model diagram. Following diagram was drawn using the **MySQL Workbench** Program.
 ![DB](https://user-images.githubusercontent.com/15064156/67115635-a8b43f80-f219-11e9-870c-3b249aa07908.png)
+
+
 ### View - React
 Brief view relationship is as following
 ![Picture1](https://user-images.githubusercontent.com/15064156/67136307-89400580-f25f-11e9-8237-ef33aca581ce.png)
 ![Picture2](https://user-images.githubusercontent.com/15064156/67136309-8a713280-f25f-11e9-9ea9-b7bebee3bc7e.png)
+
+
 ### Controller - Redux
 ### Deployment
 
@@ -25,6 +29,7 @@ Brief view relationship is as following
 ### Frontend Relations
 ### Backend Design
 Below are API endpoints for our application:
+
 |API|GET|POST|PUT|DELETE|PATCH|
 |:-----|:-----|:-----|:-----|:-----|:-----|
 |api/signin|X|Provide an access key|X|X|X|
@@ -46,6 +51,10 @@ Below are API endpoints for our application:
 ***
 
 ## Implementation Plan
+// TODO Implementation Plan Here
+
+***
+
 ## Testing Plan
 ### Unit Testing
 ### Functional Testing
