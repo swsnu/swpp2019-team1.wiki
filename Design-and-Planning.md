@@ -15,6 +15,7 @@ This is django model diagram. Following diagram was drawn using the **MySQL Work
 Brief view relationship is as following
 ![Picture1](https://user-images.githubusercontent.com/15064156/67137527-d4fbaa80-f271-11e9-9826-f2734469c715.png)
 ![Picture2](https://user-images.githubusercontent.com/15064156/67136309-8a713280-f25f-11e9-9ea9-b7bebee3bc7e.png)
+
 0. Header
 ​
    - Subcomponent to all pages
@@ -25,7 +26,7 @@ Brief view relationship is as following
    - When `Sign In` or `Profile` button is clicked, go to each page of them
    - When `Sign Out` button is clicked, make the user signed out
    - When `Notification` button is clicked, expand Notification tab
-     - In Notification tab, the user can see notification list and delete notifications by clicking delete button
+   - In Notification tab, the user can see notification list and delete notifications by clicking delete button
 ​
 1. SignIn page (/signin)
 ​
