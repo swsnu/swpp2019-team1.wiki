@@ -233,7 +233,7 @@ We actually use flux pattern with Redux. But in abstraction, the dispatcher and 
 
    | API                     |          GET          |      POST       |        PUT        |    DELETE    |    PATCH     |
    | :---------------------- | :-------------------: | :-------------: | :---------------: | :----------: | :----------: |
-   | api/match               |           X           | ㅊㄲㄸㅁㅆㄸ_ㅡ |         X         |      X       |      X       |
+   | api/match               |           X           |  CREATE_MATCH   |         X         |      X       |      X       |
    | api/match/:id           |       GET_MATCH       |        X        | CHANGE_MATCH_INFO | DELETE_MATCH | REPORT_MATCH |
    | api/match/:id/join      |           X           |   JOIN_MATCH    |         X         |  QUIT_MATCH  |      X       |
    | api/match/new           |    GET_NEW_MATCHES    |        X        |         X         |      X       |      X       |
