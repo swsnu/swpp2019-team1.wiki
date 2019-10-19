@@ -1,7 +1,7 @@
 # Matchmaker Requirements and Specification Document
 
 ## Document Revision History
-_Rev. 1.0 2019-10-05 - initial version_sprint1
+_Rev. 1.0 2019-10-05 - initial version_sprint1  <br>
 _Rev. 1.1 2019-10-19 - Frontend UI changed_sprint2
 
 ## Project Abstract
