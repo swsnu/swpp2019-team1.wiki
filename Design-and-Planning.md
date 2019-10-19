@@ -60,13 +60,16 @@ Brief view relationship is as following
    - When `Enter Chat Room` button is clicked, go to `ChatRoom` page
    - Show `Edit` button if the user is the host of the Match
    - When `Edit` button is clicked, go to `MatchEdit` page
+   - When `Report` button is clicked, show pop up for reason and report current match
 ​
 6. MatchEdit page (/match/:id/edit)
 ​
    - Show original `title`, `category`, `location`, `time`, `restrict`, `interval`, `additionalInfo` value of the Match
 ​
    - Get `title`, `category`, `location`, `time`, `restrict`, `interval`, `additionalInfo` as input
-   - When `Edit` button is clicked, go to `MatchDetail` page
+   - When `Confirm` button is clicked, apply all changes and go to `MatchDetail` page
+   - When `Revert` button is clicked, discard all changes and go to `MatchDetail` page
+   - When `Delete` button is clicked, delete current match
 ​
 7. MatchSearch page (/match/search)
 ​
