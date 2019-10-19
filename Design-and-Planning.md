@@ -114,7 +114,7 @@ We actually use the flux pattern with Redux. But in abstraction, the dispatcher 
 
 ## Design Details
 ### Frontend Design
-![components](https://user-images.githubusercontent.com/13051400/67138702-51968500-f282-11e9-9ffe-f90f6eaccb2a.png)
+![components](https://user-images.githubusercontent.com/13051400/67140090-eeacea00-f291-11e9-9bbd-8ba4449777cf.png)
 ### Frontend Components
 #### Containers
 1. Home
@@ -245,7 +245,7 @@ We actually use the flux pattern with Redux. But in abstraction, the dispatcher 
 
 
 ### Frontend Relations
-![component_relation](https://user-images.githubusercontent.com/13051400/67138706-5b1fed00-f282-11e9-94d2-dada82e94155.png)
+![component_relation](https://user-images.githubusercontent.com/13051400/67140088-ec4a9000-f291-11e9-9577-0d7f9863d82d.png)
 
 - Lines mean dataflow.
 - props correspond with the giver's data with the corresponding name.
