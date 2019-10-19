@@ -7,7 +7,7 @@ _Rev. 1.0 2019-10-19 - initial version_sprint2
 ![System Architecture](https://i.imgur.com/IsLZRWk.png)
 
 ### Model - Django
-This is django model diagram. Following diagram was drawn using the **MySQL Workbench** Program.
+This is Django model diagram. The following diagram was drawn using the **MySQL Workbench** Program.
 ![ER-Diagram](https://user-images.githubusercontent.com/15064156/67137969-00819380-f278-11e9-8293-1c6874473660.png)
 
 
@@ -21,12 +21,12 @@ Brief view relationship is as following
    - Subcomponent to all pages
    - Show `Logo` link
    - When `Logo` link is clicked, go to home page
-   - Show `Sign In` button when user is not logged in
-   - Show `Sign Out`, `Profile`, `Notification` buttons when user is logged in
-   - When `Sign In` or `Profile` button is clicked, go to each page of them
-   - When `Sign Out` button is clicked, make the user signed out
-   - When `Notification` button is clicked, expand Notification tab
-   - In Notification tab, the user can see notification list and delete notifications by clicking delete button
+   - Show the `Sign In` button when the user is not logged in
+   - Show `Sign Out`, `Profile`, `Notification` buttons when the user is logged in
+   - When the `Sign In` or `Profile` button is clicked, go to each page of them
+   - When the `Sign Out` button is clicked, make the user signed out
+   - When the `Notification` button is clicked, expand Notification tab
+   - In the Notification tab, the user can see the notification list and delete notifications by clicking the `Delete` button
 ​
 1. SignIn page (/signin)
 ​
@@ -44,7 +44,7 @@ Brief view relationship is as following
    - Show `New Match` and `Hot Match` links
    - Show `Recommended Match` links and `Create Match` button if the user is logged in
    - When `Match` links are clicked, go to `MatchDetail` page
-   - When `Create Match` button is clicked, go to `MatchCreate` page
+   - When the `Create Match` button is clicked, go to `MatchCreate` page
 ​
 4. MatchCreate page (/match/create)
 ​
@@ -54,11 +54,11 @@ Brief view relationship is as following
 5. MatchDetail page (/match/:id)
 ​
    - Show `title`, `category`, `location`, `time`, `restrict`, `interval`, `additionalInfo`, and `username` of host user
-   - Show `Join` button if the user is logged in but not an attendee of the Match.
-   - When `Join` button is clicked, the user becomes an attendee and now he can see `Enter Chatroom` button
-   - Show `Enter Chat Room` button if the user is attendee of the Match
+   - Show the `Join` button if the user is logged in but not an attendee of the Match.
+   - When the `Join` button is clicked, the user becomes an attendee and now he can see `Enter Chatroom` button
+   - Show `Enter Chat Room` button if the user is an attendee of the Match
    - When `Enter Chat Room` button is clicked, go to `ChatRoom` page
-   - Show `Edit` button if the user is the host of the Match
+   - Show the `Edit` button if the user is the host of the Match
    - When `Edit` button is clicked, go to `MatchEdit` page
    - When `Report` button is clicked, show pop up for reason and report current match
 ​
@@ -75,7 +75,7 @@ Brief view relationship is as following
 ​
    - Show all `Match` links and `search` button
    - Get `category`, `location`, `time`, `keyword` as input
-   - When `search` button is clicked, show only `Match` links which are in the search result
+   - When the `search` button is clicked, show only `Match` links which are in the search result
    - When `Match` links are clicked, go to `MatchDetail` page
 ​
 8. Profile page (/profile/:id)
@@ -98,12 +98,12 @@ Brief view relationship is as following
     - Show `Profile` links of the attendees
     - Show `Chat`
     - Show `Notice` of the host
-    - Show `Rating` button after the Match is end
+    - Show the `Rating` button after the Match ends
     - The user can rate 1-5 stars with the `Rating` button.
 
 
 ### Controller - Redux
-We actually use flux pattern with Redux. But in abstraction, the dispatcher and middleware can be treated as a controller of MVC pattern. This is the flow with api between view and model
+We actually use the flux pattern with Redux. But in abstraction, the dispatcher and middleware can be treated as a controller of MVC pattern. This is the flow with API between view and model
 
 ![Controller](https://i.imgur.com/2GYER64.png)
 
@@ -184,7 +184,7 @@ We actually use flux pattern with Redux. But in abstraction, the dispatcher and 
      - XXX is mapped with state. (matchName, matchThumbnail, ...)
      - updates state when called by components which are passed this method to, as prop.
 7. MatchEdit
-   - methods with duplicated name with MatchCreate have same functionality if not mentioned.
+   - methods with a duplicated name with MatchCreate have the same functionality if not mentioned.
    - componentDidMount()
      - dispatches GET_CURRENT_USER action to UserReducy by calling getCurrentUser().
      - updates state of store by dispatching actions.
@@ -204,7 +204,7 @@ We actually use flux pattern with Redux. But in abstraction, the dispatcher and 
      - handleXXXInputChange() are called when inputs are changed
    - LocationPopUp
      - handleLocationChange() lifts data up to container by calling locationHandler().
-     - handleLocationChange() is called when state of map is changed.
+     - handleLocationChange() is called when state of the map is changed.
      - map is interconnected with Google Maps API.
 2. buttons
    - MatchDetailHostButton, MatchDetailGuestButton, MatchDetailAnonymousButton
@@ -248,7 +248,7 @@ We actually use flux pattern with Redux. But in abstraction, the dispatcher and 
 ![component_relation](https://user-images.githubusercontent.com/13051400/67138706-5b1fed00-f282-11e9-94d2-dada82e94155.png)
 
 - Lines mean dataflow.
-- props correspond with giver's data with corresponding name.
+- props correspond with the giver's data with the corresponding name.
 
 ### Frontend - View Change
 ![react-redux](https://user-images.githubusercontent.com/41810398/67138722-873b6e00-f282-11e9-97aa-9a7323217f69.jpg)
@@ -283,16 +283,38 @@ Below are API endpoints for our application:
 ***
 
 ## Implementation Plan
-// TODO Implementation Plan Here
+Our implementation plan is to follow the agile process and make a working demo at every sprint.  
+We will implement basic features in sprint 2, 3. As we progress into further sprints, we will implement other complex features.  
+Actually, we had to study backend before implementing it in sprint 2. So we will implement some simple features without backend in sprint 2. The backend of this features will be implemented in sprint 3.  
+Every member of the team will be in charge of each feature below. One member will implement frontend, backend, and test for each feature.  
+Dependency specifies features that must be implemented before the feature is implemented.
+
+| **Feature**                    | **Page**                    | **Difficulties** | **Time(Days)** | **Sprints** | **Assignee** | **Challenge**                          | **Dependency**                      |
+| ------------------------------ | --------------------------- | ---------------- | -------------- | ----------- | ------------ | -------------------------------------- | ----------------------------------- |
+| Sign  up                       | Sign  up                    | 2                | 1              | 2,3         | 제해성       |                                        |                                     |
+| Sign  In                       | Login                       | 2                | 1              | 2,3         | 김기웅       |                                        |                                     |
+| Sign  out                      | -  (Header)                 | 1                | 0.5            | 2,3         | 김기웅       |                                        |                                     |
+| Create  a Match                | Create  Match               | 2                | 1              | 2,3         | 옥선교       |                                        |                                     |
+| Join  a Match                  | Match  Detail               | 2                | 1              | 2,3         | 김대은       |                                        | Create  a Match                     |
+| Search  for a Match            | Search  Match               | 2                | 2              | 3           |              |                                        | Create  a Match                     |
+| Chat                           | Chatroom                    | 4                | 3              | 4,5         |              | Chat  API Integration                  | Join  a Match                       |
+| Rate  a Match                  | Match  Detail               | 2                | 2              | 3           |              |                                        | Join  a Match                       |
+| Report  a user                 | Profile                     | 2                | 2              | 3           |              |                                        |                                     |
+| Calendar                       | Profile                     | 3                | 2              | 4           |              |                                        | Join  a Match                       |
+| Interest  based recommendation | Home                        | 3                | 2              | 4           |              |                                        | Join  a Match                       |
+| ML-based  auto-classification  | Home                        | 4                | 3              | 5           |              | NLP  API Integration                   | Join  a Match                       |
+| Notice  by host                | -  (Header)                 | 3                | 3              | 3,4         |              |                                        | Join  a Match                       |
+| Google  Maps                    | Match  Detail, Search Match | 3                | 3              | 4,5         |              | Geo  Query API, Google Maps API Integration | Join  a Match,  Search  for a Match |
+
 
 ***
 
 ## Testing Plan
 ### Unit & Functional Testing
-Every components, reducers and modules should be tested. We will test React-Redux with Jest and Enzyme, and Django with Python unit test.
+Every component, reducer, and module should be tested. We will test React-Redux with Jest and Enzyme, and Django with Python unit test.
 For unit testing, our goal of code coverage is 80 percent.
 For functional testing, We should cover all APIs and check security issues.
 
 ### Acceptance & Integration Testing 
-For Acceptance testing, we will use Mocha because it supports for executing asynchronous test scenarios. Our goal is testing all user stories written in Requirements and Specification document.
-For integration testing, we will use travis CI for integration test.
+For Acceptance testing, we will use Mocha because it supports for executing asynchronous test scenarios. Our goal is testing all user stories written in the Requirements and Specification document.
+For integration testing, we will use Travis CI for the integration test.
