@@ -208,6 +208,7 @@ Below are API endpoints for our application:
 |api/match|X|Create new match|X|X|X|
 |api/match/:id|Match detail|X|Edit match|Delete match|Match rating|
 |api/match/:id/join|X|Join match|X|Quit match|X|
+|api/match/:id/report|X|Report match|X|X|X|
 |api/match/new|New matches|X|X|X|X|
 |api/match/hot|Hot matches|X|X|X|X|
 |api/match/recommend/:id|Recommended matches|X|X|X|X|
