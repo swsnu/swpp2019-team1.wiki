@@ -8,7 +8,7 @@ Image Here
 
 ### Model - Django
 This is django model diagram. Following diagram was drawn using the **MySQL Workbench** Program.
-![DB](https://user-images.githubusercontent.com/15064156/67115635-a8b43f80-f219-11e9-870c-3b249aa07908.png)
+![DB](https://user-images.githubusercontent.com/15064156/67137468-ea240980-f270-11e9-9da1-7fff135f3116.png)
 
 
 ### View - React
