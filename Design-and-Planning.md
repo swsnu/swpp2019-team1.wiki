@@ -129,7 +129,7 @@ We actually use flux pattern with Redux. But in abstraction, the dispatcher and 
    - onClickSignOut()
      - dispatches SIGN_OUT action to UserReducer by calling signOut().
    - onClickSignIn()
-     - redirects to "/login".
+     - redirects to "/signin".
    - onClickMyPage()
      - redirects to "/profile/:id".
    - onClickMatchMaker()
@@ -139,7 +139,7 @@ We actually use flux pattern with Redux. But in abstraction, the dispatcher and 
      - dispatches SIGN_IN action to UserReducer by calling signIn().
      - redirects to "/home" with successful dispatching.
    - onClickSignUp()
-     - redirects to "/register"
+     - redirects to "/signup"
    - validateForm()
      - validates email and password in state.
      - returns true if values of state is valid. else, returns false.
