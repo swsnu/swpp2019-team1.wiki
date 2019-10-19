@@ -251,7 +251,7 @@ We actually use the flux pattern with Redux. But in abstraction, the dispatcher 
 - props correspond with the giver's data with the corresponding name.
 
 ### Frontend - View Change
-![react-redux](https://user-images.githubusercontent.com/41810398/67138722-873b6e00-f282-11e9-97aa-9a7323217f69.jpg)
+![view change](https://user-images.githubusercontent.com/41810398/67139237-b0f79380-f288-11e9-83fd-87dc7550e15c.jpg)
 
 ### Frontend - Reducer
 ![react-redux](https://user-images.githubusercontent.com/41810398/67138722-873b6e00-f282-11e9-97aa-9a7323217f69.jpg)
