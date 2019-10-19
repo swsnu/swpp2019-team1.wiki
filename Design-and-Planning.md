@@ -247,6 +247,10 @@ We actually use flux pattern with Redux. But in abstraction, the dispatcher and 
 ### Frontend Relations
 ![component_relation](https://user-images.githubusercontent.com/13051400/67138706-5b1fed00-f282-11e9-94d2-dada82e94155.png)
 
+
+### Frontend - Reducer
+![react-redux](https://user-images.githubusercontent.com/41810398/67138722-873b6e00-f282-11e9-97aa-9a7323217f69.jpg)
+
 - Lines mean dataflow.
 - props correspond with giver's data with corresponding name.
 ### Backend Design
