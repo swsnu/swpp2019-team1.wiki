@@ -114,7 +114,7 @@ We actually use flux pattern with Redux. But in abstraction, the dispatcher and 
 
 ## Design Details
 ### Frontend Design
-
+![components](https://user-images.githubusercontent.com/13051400/67138702-51968500-f282-11e9-9ffe-f90f6eaccb2a.png)
 ### Frontend Components
 #### Containers
 1. Home
@@ -245,6 +245,10 @@ We actually use flux pattern with Redux. But in abstraction, the dispatcher and 
 
 
 ### Frontend Relations
+![component_relation](https://user-images.githubusercontent.com/13051400/67138706-5b1fed00-f282-11e9-94d2-dada82e94155.png)
+
+- Lines mean dataflow.
+- props correspond with giver's data with corresponding name.
 ### Backend Design
 Below are API endpoints for our application:
 
@@ -277,6 +281,11 @@ Below are API endpoints for our application:
 ***
 
 ## Testing Plan
-### Unit Testing
-### Functional Testing
-### Acceptance & Integration Testing
+### Unit & Functional Testing
+Every components, reducers and modules should be tested. We will test React-Redux with Jest and Enzyme, and Django with Python unit test.
+For unit testing, our goal of code coverage is 80 percent.
+For functional testing, We should cover all APIs and check security issues.
+
+### Acceptance & Integration Testing 
+For Acceptance testing, we will use Mocha because it supports for executing asynchronous test scenarios. Our goal is testing all user stories written in Requirements and Specification document.
+For integration testing, we will use travis CI for integration test.
