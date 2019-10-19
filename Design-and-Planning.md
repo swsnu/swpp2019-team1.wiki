@@ -7,7 +7,7 @@ _Rev. 1.0 2019-10-19 - initial version_sprint2
 ![System Architecture](https://i.imgur.com/IsLZRWk.png)
 
 ### Model - Django
-This is Django model diagram. The following diagram was drawn using the **MySQL Workbench** Program.
+This is Django model diagram. The following diagram was drawn using the **MySQL Workbench**.
 ![ER-Diagram](https://user-images.githubusercontent.com/15064156/67137969-00819380-f278-11e9-8293-1c6874473660.png)
 
 
