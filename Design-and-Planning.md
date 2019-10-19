@@ -4,7 +4,7 @@
 _Rev. 1.0 2019-10-19 - initial version_sprint2
 
 ## System Architecture
-<a href="https://imgur.com/IsLZRWk"><img src="https://i.imgur.com/IsLZRWk.png" title="source: imgur.com" /></a>
+![System Architecture](https://i.imgur.com/IsLZRWk.png)
 
 ### Model - Django
 This is django model diagram. Following diagram was drawn using the **MySQL Workbench** Program.
@@ -102,7 +102,7 @@ Brief view relationship is as following
 ### Controller - Redux
 We actually use flux pattern with Redux. But in abstraction, the dispatcher and middleware can be treated as a controller of MVC pattern. This is the flow with api between view and model
 
-<a href="https://imgur.com/2GYER64"><img src="https://i.imgur.com/2GYER64.png" title="source: imgur.com" /></a>
+![Controller](https://i.imgur.com/2GYER64.png)
 
 ### Deployment
 
