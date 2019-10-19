@@ -15,6 +15,87 @@ This is django model diagram. Following diagram was drawn using the **MySQL Work
 Brief view relationship is as following
 ![Picture1](https://user-images.githubusercontent.com/15064156/67137527-d4fbaa80-f271-11e9-9826-f2734469c715.png)
 ![Picture2](https://user-images.githubusercontent.com/15064156/67136309-8a713280-f25f-11e9-9ea9-b7bebee3bc7e.png)
+0. Header
+​
+   - Subcomponent to all pages
+   - Show `Logo` link
+   - When `Logo` link is clicked, go to home page
+   - Show `Sign In` button when user is not logged in
+   - Show `Sign Out`, `Profile`, `Notification` buttons when user is logged in
+   - When `Sign In` or `Profile` button is clicked, go to each page of them
+   - When `Sign Out` button is clicked, make the user signed out
+   - When `Notification` button is clicked, expand Notification tab
+     - In Notification tab, the user can see notification list and delete notifications by clicking delete button
+​
+1. SignIn page (/signin)
+​
+   - Get `email`, `password` as input
+   -  If `email` and `password` are valid,make the user signed in and go to `Home` page
+   - When `Sign Up` button is clicked, go to `SignUp` page
+​
+2. SignUp page (/signup)
+​
+   - Get `email`, `password`, `password confirmation`, `username`, `first name`, `last name`, `phone number`, `gender`, `birthdate` as input
+   - When `Sign Up` button is clicked, go to `Home` page
+​
+3. Home page (/home)
+​
+   - Show `New Match` and `Hot Match` links
+   - Show `Recommended Match` links and `Create Match` button if the user is logged in
+   - When `Match` links are clicked, go to `MatchDetail` page
+   - When `Create Match` button is clicked, go to `MatchCreate` page
+​
+4. MatchCreate page (/match/create)
+​
+   - Get `title`, `category`, `location`, `time`, `restrict`, `interval`, `additionalInfo` as input
+   - When `Create` button is clicked, go to `MatchDetail` page
+​
+5. MatchDetail page (/match/:id)
+​
+   - Show `title`, `category`, `location`, `time`, `restrict`, `interval`, `additionalInfo`, and `username` of host user
+   - Show `Join` button if the user is logged in but not an attendee of the Match.
+   - When `Join` button is clicked, the user becomes an attendee and now he can see `Enter Chatroom` button
+   - Show `Enter Chat Room` button if the user is attendee of the Match
+   - When `Enter Chat Room` button is clicked, go to `ChatRoom` page
+   - Show `Edit` button if the user is the host of the Match
+   - When `Edit` button is clicked, go to `MatchEdit` page
+​
+6. MatchEdit page (/match/:id/edit)
+​
+   - Show original `title`, `category`, `location`, `time`, `restrict`, `interval`, `additionalInfo` value of the Match
+​
+   - Get `title`, `category`, `location`, `time`, `restrict`, `interval`, `additionalInfo` as input
+   - When `Edit` button is clicked, go to `MatchDetail` page
+​
+7. MatchSearch page (/match/search)
+​
+   - Show all `Match` links and `search` button
+   - Get `category`, `location`, `time`, `keyword` as input
+   - When `search` button is clicked, show only `Match` links which are in the search result
+   - When `Match` links are clicked, go to `MatchDetail` page
+​
+8. Profile page (/profile/:id)
+​
+   - Show `username`, `profilePicture`, `email`, `phoneNumber`, `categoryId`
+   - Show `Match` links and their `time`, `location` in calendar form
+   - Show `Edit` button if the profile is the user's
+   - When `Edit` button is clicked, go to `ProfileEdit` page
+​
+9. ProfileEdit page (/profile/:id/edit)
+​
+   - Show original `emailPublic`, `schedulePublic`, `interestPublic`, `phonePublic`, `categoryId` value of the user
+   - Get new `emailPublic`, `schedulePublic`, `interestPublic`, `phonePublic`, `categoryId` as input
+   - Show `Change Password` button
+   - When `Change Password` button is clicked, the user can input new password in `Change Password` pop-up
+   - When `Save` button is clicked, go to `Profile` page
+​
+10. ChatRoom page (/chatroom)
+​
+    - Show `Profile` links of the attendees
+    - Show `Chat`
+    - Show `Notice` of the host
+    - Show `Rating` button after the Match is end
+    - The user can rate 1-5 stars with the `Rating` button.
 
 
 ### Controller - Redux
