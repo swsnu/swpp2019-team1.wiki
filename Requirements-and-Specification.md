@@ -2,6 +2,7 @@
 
 ## Document Revision History
 _Rev. 1.0 2019-10-05 - initial version_sprint1
+_Rev. 
 
 ## Project Abstract
  &nbsp; Grouping service for random people to gather together. People can meet others using this service and do activities together. Sometimes, we have to find random people. This can happen voluntarily for some people and in some cases, we have to meet random people for different reasons such as a lack of available people. This service fits well for those users. Users can create a “Match” so that they can find people to do activities together and also users can participate in some Matches which are already made. This service also recommends some activities that would match well with the users using preset and ML-based recommendations.  
@@ -209,5 +210,5 @@ Features for the first iteration(Sprint 2).
 ***
 
 ## User Interface Requirements
-![UI1](https://user-images.githubusercontent.com/15064156/66249958-ac09ee80-e776-11e9-8e54-c74975e25c3a.png)
-![UI2](https://user-images.githubusercontent.com/15064156/66249842-b32ffd00-e774-11e9-820f-6362fbea116b.png)
+![UI1](https://user-images.githubusercontent.com/15064156/67136307-89400580-f25f-11e9-8237-ef33aca581ce.png)
+![UI2](https://user-images.githubusercontent.com/15064156/67136309-8a713280-f25f-11e9-9ea9-b7bebee3bc7e.png)
