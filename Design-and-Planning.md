@@ -193,6 +193,54 @@ We actually use flux pattern with Redux. But in abstraction, the dispatcher and 
      - return true if currentUser.idUser == matchInfo.hostUserId.
 
 
+#### Components
+1. forms
+   - SignInForm, SignUpForm, MatchForm
+     - XXX in handleXXXInputChange() and inputXXXHandler() are mapped with non-function props.
+     - handleXXXInputChange() lifts inputs up to container by calling inputXXXHandler().
+     - handleXXXInputChange() are called when inputs are changed
+   - LocationPopUp
+     - handleLocationChange() lifts data up to container by calling locationHandler().
+     - handleLocationChange() is called when state of map is changed.
+     - map is interconnected with Google Maps API.
+2. buttons
+   - MatchDetailHostButton, MatchDetailGuestButton, MatchDetailAnonymousButton
+     - onClickXXX() are props passed by container.
+     - onClickXXX() are called when user click button with corresponding name
+3. informations
+   - MatchNotification, MatchDetailInfo, MatchSimpleInfo
+     - props are passed by container.
+   - MatchThumbnail
+     - onClickMatch() is optional prop.
+     - handleClickThumbnail() calls onClickMatch() when user click thumbnail if onClickMatch() is passed.
+4. Navbars
+   - NavBarAnonymous, NavBarSignedIn
+     - onClickXXX() are props passed by container.
+     - onClickXXX() are called when user click button with corresponding name
+
+#### Reducers
+1. UserReducer
+
+   | API          |       GET        |   POST   | PUT  | DELETE | PATCH |
+   | :----------- | :--------------: | :------: | :--: | :----: | :---: |
+   | api/signin   |        X         | SIGN_IN  |  X   |   X    |   X   |
+   | api/signout  |        X         | SIGN_OUT |  X   |   X    |   X   |
+   | api/signup   |        X         | SIGN_UP  |  X   |   X    |   X   |
+   | api/user     | GET_CURRENT_USER |    X     |  X   |   X    |   X   |
+   | api/user/:id |     GET_USER     |    X     |  X   |   X    |   X   |
+
+2. MatchReducer
+
+   | API                     |          GET          |      POST       |        PUT        |    DELETE    |    PATCH     |
+   | :---------------------- | :-------------------: | :-------------: | :---------------: | :----------: | :----------: |
+   | api/match               |           X           | ㅊㄲㄸㅁㅆㄸ_ㅡ |         X         |      X       |      X       |
+   | api/match/:id           |       GET_MATCH       |        X        | CHANGE_MATCH_INFO | DELETE_MATCH | REPORT_MATCH |
+   | api/match/:id/join      |           X           |   JOIN_MATCH    |         X         |  QUIT_MATCH  |      X       |
+   | api/match/new           |    GET_NEW_MATCHES    |        X        |         X         |      X       |      X       |
+   | api/match/hot           |    GET_HOT_MATCHES    |        X        |         X         |      X       |      X       |
+   | api/match/recommend/:id | GET_RECOMMEND_MATCHES |        X        |         X         |      X       |      X       |
+
+
 ### Frontend Relations
 ### Backend Design
 Below are API endpoints for our application:
