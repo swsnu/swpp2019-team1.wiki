@@ -1,4 +1,4 @@
-# Matchmaker Requirements and Specification Document
+# Matchmaker Design and Planning Document
 
 ## Document Revision History
 _Rev. 1.0 2019-10-19 - initial version_sprint2
