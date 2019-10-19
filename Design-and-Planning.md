@@ -4,7 +4,7 @@
 _Rev. 1.0 2019-10-19 - initial version_sprint2
 
 ## System Architecture
-Image Here
+<a href="https://imgur.com/IsLZRWk"><img src="https://i.imgur.com/IsLZRWk.png" title="source: imgur.com" /></a>
 
 ### Model - Django
 This is django model diagram. Following diagram was drawn using the **MySQL Workbench** Program.
