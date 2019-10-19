@@ -292,7 +292,7 @@ Dependency specifies features that must be implemented before the feature is imp
 | **Feature**                    | **Page**                    | **Difficulties** | **Time(Days)** | **Sprints** | **Assignee** | **Challenge**                          | **Dependency**                      |
 | ------------------------------ | --------------------------- | ---------------- | -------------- | ----------- | ------------ | -------------------------------------- | ----------------------------------- |
 | Sign  up                       | Sign  up                    | 2                | 1              | 2,3         | 제해성       |                                        |                                     |
-| Sign  In                       | Login                       | 2                | 1              | 2,3         | 김기웅       |                                        |                                     |
+| Sign  in                       | Login                       | 2                | 1              | 2,3         | 김기웅       |                                        |                                     |
 | Sign  out                      | -  (Header)                 | 1                | 0.5            | 2,3         | 김기웅       |                                        |                                     |
 | Create  a Match                | Create  Match               | 2                | 1              | 2,3         | 옥선교       |                                        |                                     |
 | Join  a Match                  | Match  Detail               | 2                | 1              | 2,3         | 김대은       |                                        | Create  a Match                     |
@@ -302,7 +302,7 @@ Dependency specifies features that must be implemented before the feature is imp
 | Report  a user                 | Profile                     | 2                | 2              | 3           |              |                                        |                                     |
 | Calendar                       | Profile                     | 3                | 2              | 4           |              |                                        | Join  a Match                       |
 | Interest  based recommendation | Home                        | 3                | 2              | 4           |              |                                        | Join  a Match                       |
-| ML-based  auto-classification  | Home                        | 4                | 3              | 5           |              | NLP  API Integration                   | Join  a Match                       |
+| ML-based  auto-classification  | Home                        | 4                | 3              | 5           |              | NLP  API integration                   | Join  a Match                       |
 | Notice  by host                | -  (Header)                 | 3                | 3              | 3,4         |              |                                        | Join  a Match                       |
 | Google  Maps                    | Match  Detail, Search Match | 3                | 3              | 4,5         |              | Geo  Query API, Google Maps API Integration | Join  a Match,  Search  for a Match |
 
