@@ -25,7 +25,104 @@ Brief view relationship is as following
 
 ## Design Details
 ### Frontend Design
+
 ### Frontend Components
+
+#### Containers
+1. Home
+
+   - componentDidMount()
+     - calls getNewMatches(),  getHotMatches(), getRecommendedMatches().
+     - updates state of store by dispatching actions.
+
+   - onClickCreate()
+     - redirects to ''/match/create".
+   - onClickMatch(number)
+     - redirects to "/match/:id" .
+
+2. Header
+
+   - onClickSignOut()
+     - dispatches SIGN_OUT action to UserReducer by calling signOut().
+   - onClickSignIn()
+     - redirects to "/login".
+   - onClickMyPage()
+     - redirects to "/profile/:id".
+   - onClickMatchMaker()
+     - redirects to "/home".
+
+3. SignIn
+
+   - onClickSignIn()
+     - dispatches SIGN_IN action to UserReducer by calling signIn().
+     - redirects to "/home" with successful dispatching.
+   - onClickSignUp()
+     - redirects to "/register"
+   - validateForm()
+     - validates email and password in state.
+     - returns true if values of state is valid. else, returns false.
+   - handleInputXXXChange()
+     - XXX is mapped with state. (email and password)
+     - updates state when called by components which are passed this method to, as prop.
+
+4. SignUp
+
+   - onClickSignUp()
+     - dispatches SIGN_UP action to UserReducer by calling signUp().
+     - redirects to "/home" with successful dispatching.
+   - validateForm()
+     - validates state.
+     - returns true if values of state are valid. else, returns false.
+   - handleInputXXXChange()
+     - XXX is mapped with state. (email, password, ...)
+     - updates state when called by components which are passed this method to, as prop.
+
+5. MathchDetail
+
+   - onClickEdit()
+     - redirects to "/match/:id/edit".
+   - onClickCancel()
+     - redirects to previous page.
+   - onClickJoin()
+     - dispatches JOIN_MATCH action to MatchReducer by calling joinMatch().
+     - redirects to "/match/:id/chat" with successful dispatching.
+   - onClickQuit()
+     - dispatches QUIT_MATCH action to MatchReducer by calling quitMatch().
+   - onClickUser()
+     - redirects to "/profile/:id".
+
+6. MatchCreate
+
+   - componentDidMount()
+     - dispatches GET_CURRENT_USER action to UserReducy by calling getCurrentUser().
+     - updates state of store by dispatching actions.
+
+   - onClickCreate()
+     - dispatches CREATE_MATCH action to MatchReducer by calling CreateMatch().
+     - redirects to "/match/:id" with successful dispatching.
+   - validateForm()
+     - validates state.
+     - returns true if values of state are valid. else, returns false.
+   - handleLocationSearch()
+     - updates state when called by LocationPopUp which are passed this method to, as prop.
+   - handleInputXXXChange()
+     - XXX is mapped with state. (matchName, matchThumbnail, ...)
+     - updates state when called by components which are passed this method to, as prop.
+
+7. MatchEdit
+
+   - methods with duplicated name with MatchCreate have same functionality if not mentioned.
+   - componentDidMount()
+     - dispatches GET_CURRENT_USER action to UserReducy by calling getCurrentUser().
+     - updates state of store by dispatching actions.
+     - redirects to previous page user is not host of match.
+   - onClickConfirm()
+     - dispatches CHANGE_MATCH_INFO action to MatchReducer by calling changeMatchInfo().
+     - redirects to "/match/:id" with successful dispatching.
+   - isHost()
+     - return true if currentUser.idUser == matchInfo.hostUserId.
+
+
 ### Frontend Relations
 ### Backend Design
 Below are API endpoints for our application:
