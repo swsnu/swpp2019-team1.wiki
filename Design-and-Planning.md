@@ -31,7 +31,7 @@ Brief view relationship is as following
 Below are API endpoints for our application:
 
 |API|GET|POST|PUT|DELETE|PATCH|
-|:-----|:-----|:-----|:-----|:-----|:-----|
+|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|
 |api/signin|X|Provide an access key|X|X|X|
 |api/signout|X|Discard an access key|X|X|X|
 |api/signup|X|Add a new user|X|X|X|
