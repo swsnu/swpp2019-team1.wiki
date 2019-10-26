@@ -273,7 +273,7 @@ Below are API endpoints for our application:
 |api/match/:id/report|X|Report match|X|X|X|
 |api/match/new|New matches|X|X|X|X|
 |api/match/hot|Hot matches|X|X|X|X|
-|api/match/recommend/:id|Recommended matches|X|X|X|X|
+|api/match/recommend|Recommended matches|X|X|X|X|
 |api/search|Search Result|X|X|X|X|
 |api/notification|X|Create new notification|X|X|X|
 |api/notification/:id|X|X|X|Delete notification|Read check|
