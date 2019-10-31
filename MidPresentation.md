@@ -1,10 +1,10 @@
 Demo plans
 1. Parts for each
 
-helloing0119
-eodmsabc
-HaeTheong
-uyw4687
+helloing0119  
+eodmsabc  
+HaeTheong  
+uyw4687  
 
 2. Files to prepare
 
