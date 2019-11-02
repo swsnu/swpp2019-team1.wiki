@@ -259,26 +259,26 @@ We actually use the flux pattern with Redux. But in abstraction, the dispatcher 
 ### Backend Design
 Below are API endpoints for our application:
 
-|API|GET|POST|PUT|DELETE|PATCH|
-|:-----|:-----:|:-----:|:-----:|:-----:|:-----:|
-|api/signin|X|Provide an access key|X|X|X|
-|api/signout|X|Discard an access key|X|X|X|
-|api/signup|X|Add a new user|X|X|X|
-|api/user|Simple info & notifications|X|X|X|X|
-|api/user/:id|User profile in detail|Edit profile|X|X|X|
-|api/user/:id/report|X|Report user|X|X|X|
-|api/match|X|Create new match|X|X|X|
-|api/match/:id|Match detail|X|Edit match|Delete match|Match rating|
-|api/match/:id/join|X|Join match|X|Quit match|X|
+|API                 |GET    |POST   |PUT|DELETE|PATCH|
+|:-------------------|:-----:|:-----:|:-----:|:-----:|:-----:|
+|api/user/signin     |X|Provide an access key|X|X|X|
+|api/user/signout    |X|Discard an access key|X|X|X|
+|api/user/signup     |X|Add a new user|X|X|X|
+|api/user            |Simple info & notifications|X|X|X|X|
+|api/user/:id        |User profile in detail|Edit profile|X|X|X|
+|api/user/:id/report |X|Report user|X|X|X|
+|api/match           |X|Create new match|X|X|X|
+|api/match/:id       |Match detail|X|Edit match|Delete match|Match rating|
+|api/match/:id/join  |X|Join match|X|Quit match|X|
 |api/match/:id/report|X|Report match|X|X|X|
-|api/match/new|New matches|X|X|X|X|
-|api/match/hot|Hot matches|X|X|X|X|
-|api/match/recommend|Recommended matches|X|X|X|X|
-|api/search|Search Result|X|X|X|X|
-|api/notification|X|Create new notification|X|X|X|
+|api/match/new       |New matches|X|X|X|X|
+|api/match/hot       |Hot matches|X|X|X|X|
+|api/match/recommend |Recommended matches|X|X|X|X|
+|api/search          |Search Result|X|X|X|X|
+|api/notification    |X|Create new notification|X|X|X|
 |api/notification/:id|X|X|X|Delete notification|Read check|
-|api/chat/:id|External Chatting API|||||
-|api/map|Google Map API|||||
+|api/chat/:id        |External Chatting API|||||
+|api/map             |Google Map API|||||
 
 ***
 
