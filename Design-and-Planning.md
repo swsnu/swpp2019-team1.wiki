@@ -242,6 +242,7 @@ We actually use the flux pattern with Redux. But in abstraction, the dispatcher 
    | api/match/new           |    GET_NEW_MATCHES    |        X        |         X         |      X       |      X       |
    | api/match/hot           |    GET_HOT_MATCHES    |        X        |         X         |      X       |      X       |
    | api/match/recommend/:id | GET_RECOMMEND_MATCHES |        X        |         X         |      X       |      X       |
+   | api/match/search        |   GET_SEARCH_RESULT   |        X        |         X         |      X       |      X       |
 
 
 ### Frontend Relations
@@ -274,7 +275,7 @@ Below are API endpoints for our application:
 |api/match/new       |New matches|X|X|X|X|
 |api/match/hot       |Hot matches|X|X|X|X|
 |api/match/recommend |Recommended matches|X|X|X|X|
-|api/search          |Search Result|X|X|X|X|
+|api/match/search    |Search Result|X|X|X|X|
 |api/notification    |X|Create new notification|X|X|X|
 |api/notification/:id|X|X|X|Delete notification|Read check|
 |api/chat/:id        |External Chatting API|||||
