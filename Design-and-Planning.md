@@ -224,13 +224,13 @@ We actually use the flux pattern with Redux. But in abstraction, the dispatcher 
 #### Reducers
 1. UserReducer
 
-   | API          |       GET        |   POST   | PUT  | DELETE | PATCH |
-   | :----------- | :--------------: | :------: | :--: | :----: | :---: |
-   | api/signin   |        X         | SIGN_IN  |  X   |   X    |   X   |
-   | api/signout  |        X         | SIGN_OUT |  X   |   X    |   X   |
-   | api/signup   |        X         | SIGN_UP  |  X   |   X    |   X   |
-   | api/user     | GET_CURRENT_USER |    X     |  X   |   X    |   X   |
-   | api/user/:id |     GET_USER     |    X     |  X   |   X    |   X   |
+   | API               |       GET        |   POST   | PUT  | DELETE | PATCH |
+   | :---------------- | :--------------: | :------: | :--: | :----: | :---: |
+   | api/user/signin   |        X         | SIGN_IN  |  X   |   X    |   X   |
+   | api/user/signout  |        X         | SIGN_OUT |  X   |   X    |   X   |
+   | api/user/signup   |        X         | SIGN_UP  |  X   |   X    |   X   |
+   | api/user          | GET_CURRENT_USER |    X     |  X   |   X    |   X   |
+   | api/user/:id      |     GET_USER     |    X     |  X   |   X    |   X   |
 
 2. MatchReducer
 
