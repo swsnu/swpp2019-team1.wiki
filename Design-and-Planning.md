@@ -13,7 +13,7 @@ This is Django model diagram. The following diagram was drawn using the **MySQL 
 
 ### View - React
 Brief view relationship is as following
-![Picture1](https://user-images.githubusercontent.com/15064156/67137877-fd39d800-f276-11e9-983a-e52750cc7a41.png)
+![Picture1](https://user-images.githubusercontent.com/15064156/68087620-080d8300-fe9b-11e9-952b-44a2585ebf89.png)
 ![Picture2](https://user-images.githubusercontent.com/15064156/67136309-8a713280-f25f-11e9-9ea9-b7bebee3bc7e.png)
 
 0. Header
