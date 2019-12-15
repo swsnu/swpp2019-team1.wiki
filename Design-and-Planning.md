@@ -294,18 +294,17 @@ Dependency specifies features that must be implemented before the feature is imp
 | ------------------------------ | --------------------------- | ---------------- | -------------- | ----------- | ------------ | -------------------------------------- | ----------------------------------- |
 | Sign  up                       | Sign  up                    | 2                | 1              | 2,3         | 제해성       |                                        |                                     |
 | Sign  in                       | Login                       | 2                | 1              | 2,3         | 김기웅       |                                        |                                     |
-| Sign  out                      | -  (Header)                 | 1                | 0.5            | 2,3         | 김기웅       |                                        |                                     |
+| Sign  out                      | -  (Header)                 | 1                | 0.5            | 2,3         | 김대은       |                                        |                                     |
 | Create  a Match                | Create  Match               | 2                | 1              | 2,3         | 옥선교       |                                        |                                     |
 | Join  a Match                  | Match  Detail               | 2                | 1              | 2,3         | 김대은       |                                        | Create  a Match                     |
-| Search  for a Match            | Search  Match               | 2                | 2              | 3           |              |                                        | Create  a Match                     |
-| Chat                           | Chatroom                    | 4                | 3              | 4,5         |              | Chat  API Integration                  | Join  a Match                       |
-| Rate  a Match                  | Match  Detail               | 2                | 2              | 3           |              |                                        | Join  a Match                       |
-| Report  a user                 | Profile                     | 2                | 2              | 3           |              |                                        |                                     |
-| Calendar                       | Profile                     | 3                | 2              | 4           |              |                                        | Join  a Match                       |
-| Interest  based recommendation | Home                        | 3                | 2              | 4           |              |                                        | Join  a Match                       |
-| ML-based  auto-classification  | Home                        | 4                | 3              | 5           |              | NLP  API integration                   | Join  a Match                       |
-| Notice  by host                | -  (Header)                 | 3                | 3              | 3,4         |              |                                        | Join  a Match                       |
-| Google  Maps                    | Match  Detail, Search Match | 3                | 3              | 4,5         |              | Geo  Query API, Google Maps API Integration | Join  a Match,  Search  for a Match |
+| Search  for a Match            | Search  Match               | 2                | 2              | 3           | 김대은              |                                        | Create  a Match                     |
+| Chat                           | Chatroom                    | 4                | 3              | 4,5         | 제해성        | Chat  API Integration                  | Join  a Match                       |
+| Rate  a Match                  | Match  Detail               | 2                | 2              | 3           | 옥선교        |                                        | Join  a Match                       |
+| Report  a user                 | Profile                     | 2                | 2              | 3           | 김대은       |                                        |                                     |
+| Calendar                       | Profile                     | 3                | 2              | 4           | 제해성       |                                        | Join  a Match                       |
+| Interest  based recommendation | Home                        | 3                | 2              | 4           | 제해성        |                                        | Join  a Match                       |
+| ML-based  auto-classification  | Home                        | 4                | 3              | 5           | 옥선교       | NLP  API integration                   | Join  a Match                       |
+| Google  Maps                    | Match  Detail, Search Match | 3                | 3              | 4,5         | 제해성        | Geo  Query API, Google Maps API Integration | Join  a Match,  Search  for a Match |
 
 
 ***
