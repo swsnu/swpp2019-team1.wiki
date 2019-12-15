@@ -22,11 +22,9 @@ Brief view relationship is as following
    - Show `Logo` link
    - When `Logo` link is clicked, go to home page
    - Show the `Sign In` button when the user is not logged in
-   - Show `Sign Out`, `Profile`, `Notification` buttons when the user is logged in
+   - Show `Sign Out`, `Profile` buttons when the user is logged in
    - When the `Sign In` or `Profile` button is clicked, go to each page of them
-   - When the `Sign Out` button is clicked, make the user signed out
-   - When the `Notification` button is clicked, expand Notification tab
-   - In the Notification tab, the user can see the notification list and delete notifications by clicking the `Delete` button
+   - When the `Sign Out` button is clicked, make the user signed outbutton
 ​
 1. SignIn page (/signin)
 ​
@@ -97,7 +95,6 @@ Brief view relationship is as following
 ​
     - Show `Profile` links of the attendees
     - Show `Chat`
-    - Show `Notice` of the host
     - Show the `Rating` button after the Match ends
     - The user can rate 1-5 stars with the `Rating` button.
 
@@ -211,7 +208,7 @@ We actually use the flux pattern with Redux. But in abstraction, the dispatcher 
      - onClickXXX() are props passed by container.
      - onClickXXX() are called when user click button with corresponding name
 3. informations
-   - MatchNotification, MatchDetailInfo, MatchSimpleInfo
+   - MatchDetailInfo, MatchSimpleInfo
      - props are passed by container.
    - MatchThumbnail
      - onClickMatch() is optional prop.
@@ -265,7 +262,7 @@ Below are API endpoints for our application:
 |api/user/signin     |X|Provide an access key|X|X|X|
 |api/user/signout    |X|Discard an access key|X|X|X|
 |api/user/signup     |X|Add a new user|X|X|X|
-|api/user            |Simple info & notifications|X|X|X|X|
+|api/user            |Simple info|X|X|X|X|
 |api/user/:id        |User profile in detail|Edit profile|X|X|X|
 |api/user/:id/report |X|Report user|X|X|X|
 |api/match           |X|Create new match|X|X|X|
@@ -276,8 +273,6 @@ Below are API endpoints for our application:
 |api/match/hot       |Hot matches|X|X|X|X|
 |api/match/recommend |Recommended matches|X|X|X|X|
 |api/match/search    |Search Result|X|X|X|X|
-|api/notification    |X|Create new notification|X|X|X|
-|api/notification/:id|X|X|X|Delete notification|Read check|
 |api/chat/:id        |External Chatting API|||||
 |api/map             |Google Map API|||||
 
