@@ -58,7 +58,6 @@ Brief view relationship is as following
    - When `Enter Chat Room` button is clicked, go to `ChatRoom` page
    - Show the `Edit` button if the user is the host of the Match
    - When `Edit` button is clicked, go to `MatchEdit` page
-   - When `Report` button is clicked, show pop up for reason and report current match
 ​
 6. MatchEdit page (/match/:id/edit)
 ​
@@ -95,9 +94,6 @@ Brief view relationship is as following
 ​
     - Show `Profile` links of the attendees
     - Show `Chat`
-    - Show the `Rating` button after the Match ends
-    - The user can rate 1-5 stars with the `Rating` button.
-
 
 ### Controller - Redux
 We actually use the flux pattern with Redux. But in abstraction, the dispatcher and middleware can be treated as a controller of MVC pattern. This is the flow with API between view and model
@@ -234,12 +230,13 @@ We actually use the flux pattern with Redux. But in abstraction, the dispatcher 
    | API                     |          GET          |      POST       |        PUT        |    DELETE    |    PATCH     |
    | :---------------------- | :-------------------: | :-------------: | :---------------: | :----------: | :----------: |
    | api/match               |           X           |  CREATE_MATCH   |         X         |      X       |      X       |
-   | api/match/:id           |       GET_MATCH       |        X        | CHANGE_MATCH_INFO | DELETE_MATCH | REPORT_MATCH |
+   | api/match/:id           |       GET_MATCH       |CHANGE_MATCH_INFO|         X         | DELETE_MATCH |      X       |
    | api/match/:id/join      |           X           |   JOIN_MATCH    |         X         |  QUIT_MATCH  |      X       |
    | api/match/new           |    GET_NEW_MATCHES    |        X        |         X         |      X       |      X       |
    | api/match/hot           |    GET_HOT_MATCHES    |        X        |         X         |      X       |      X       |
    | api/match/recommend/:id | GET_RECOMMEND_MATCHES |        X        |         X         |      X       |      X       |
    | api/match/search        |   GET_SEARCH_RESULT   |        X        |         X         |      X       |      X       |
+   | api/match/nlp           |           X           |  SEND_NLP_TEXT  |         X         |      X       |      X       |
 
 
 ### Frontend Relations
@@ -264,17 +261,16 @@ Below are API endpoints for our application:
 |api/user/signup     |X|Add a new user|X|X|X|
 |api/user            |Simple info|X|X|X|X|
 |api/user/:id        |User profile in detail|Edit profile|X|X|X|
-|api/user/:id/report |X|Report user|X|X|X|
 |api/match           |X|Create new match|X|X|X|
-|api/match/:id       |Match detail|X|Edit match|Delete match|Match rating|
+|api/match/:id       |Match detail|X|Edit match|Delete match|X|
 |api/match/:id/join  |X|Join match|X|Quit match|X|
-|api/match/:id/report|X|Report match|X|X|X|
 |api/match/new       |New matches|X|X|X|X|
 |api/match/hot       |Hot matches|X|X|X|X|
 |api/match/recommend |Recommended matches|X|X|X|X|
 |api/match/search    |Search Result|X|X|X|X|
 |api/chat/:id        |External Chatting API|||||
 |api/map             |Google Map API|||||
+|api/match/nlp       |X|Get NLP result|X|X|X|
 
 ***
 
@@ -294,8 +290,6 @@ Dependency specifies features that must be implemented before the feature is imp
 | Join  a Match                  | Match  Detail               | 2                | 1              | 2,3         | 김대은       |                                        | Create  a Match                     |
 | Search  for a Match            | Search  Match               | 2                | 2              | 3           | 김대은              |                                        | Create  a Match                     |
 | Chat                           | Chatroom                    | 4                | 3              | 4,5         | 제해성        | Chat  API Integration                  | Join  a Match                       |
-| Rate  a Match                  | Match  Detail               | 2                | 2              | 3           | 옥선교        |                                        | Join  a Match                       |
-| Report  a user                 | Profile                     | 2                | 2              | 3           | 김대은       |                                        |                                     |
 | Calendar                       | Profile                     | 3                | 2              | 4           | 제해성       |                                        | Join  a Match                       |
 | Interest  based recommendation | Home                        | 3                | 2              | 4           | 제해성        |                                        | Join  a Match                       |
 | ML-based  auto-classification  | Home                        | 4                | 3              | 5           | 옥선교       | NLP  API integration                   | Join  a Match                       |
