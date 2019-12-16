@@ -249,7 +249,7 @@ We actually use the flux pattern with Redux. But in abstraction, the dispatcher 
 ![view change](https://user-images.githubusercontent.com/41810398/68085199-c2908c00-fe81-11e9-9bac-23ded9fac269.jpg)
 
 ### Frontend - Reducer
-![react-redux](https://user-images.githubusercontent.com/41810398/67138722-873b6e00-f282-11e9-97aa-9a7323217f69.jpg)
+![react-redux](https://user-images.githubusercontent.com/41810398/70923791-cfe98a80-206b-11ea-82a5-7253acc7f897.jpg)
 
 ### Backend Design
 Below are API endpoints for our application:
