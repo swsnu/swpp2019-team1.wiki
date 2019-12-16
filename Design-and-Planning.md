@@ -106,8 +106,7 @@ We actually use the flux pattern with Redux. But in abstraction, the dispatcher 
 ***
 
 ## Design Details
-### Frontend Design
-![components](https://user-images.githubusercontent.com/13051400/67140090-eeacea00-f291-11e9-9bbd-8ba4449777cf.png)
+### Frontend Design![components](https://user-images.githubusercontent.com/41810398/70927654-bbf55700-2072-11ea-8fa9-2a707a042720.jpg)
 ### Frontend Components
 #### Containers
 1. Home
