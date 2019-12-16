@@ -240,7 +240,7 @@ We actually use the flux pattern with Redux. But in abstraction, the dispatcher 
 
 
 ### Frontend Relations
-![component_relation](https://user-images.githubusercontent.com/13051400/67140088-ec4a9000-f291-11e9-9577-0d7f9863d82d.png)
+![component_relation](https://user-images.githubusercontent.com/41810398/70926838-25746600-2071-11ea-9d30-01783f4e9c8b.jpg)
 
 - Lines mean dataflow.
 - props correspond with the giver's data with the corresponding name.
