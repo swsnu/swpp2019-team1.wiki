@@ -98,7 +98,8 @@ Brief view relationship is as following
 ### Controller - Redux
 We actually use the flux pattern with Redux. But in abstraction, the dispatcher and middleware can be treated as a controller of MVC pattern. This is the flow with API between view and model
 
-![Controller](https://i.imgur.com/2GYER64.png)
+![Controller](https://user-images.githubusercontent.com/14370645/71006768-3bddf880-2129-11ea-98c1-c137e6b5ccbe.png)
+
 
 ### Deployment
 
