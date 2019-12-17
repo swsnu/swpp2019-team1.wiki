@@ -93,9 +93,8 @@ Brief view relationship is as following
    - When `Change Password` button is clicked, the user can input new password in `Change Password` pop-up
    - When `Save` button is clicked, go to `Profile` page
 ​
-10. ChatRoom page (/chatroom)
+10. ChatRoom page (/match/:id/chatroom)
 ​
-    - Show `Profile` links of the attendees
     - Show `Chat`
 
 ### Controller - Redux
