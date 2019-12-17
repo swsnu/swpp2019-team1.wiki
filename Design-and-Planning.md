@@ -221,21 +221,21 @@ We actually use the flux pattern with Redux. But in abstraction, the dispatcher 
    | :---------------- | :--------------: | :------: | :--: | :----: | :---: |
    | api/user/signin   |        X         | SIGN_IN  |  X   |   X    |   X   |
    | api/user/signout  |        X         | SIGN_OUT |  X   |   X    |   X   |
-   | api/user/signup   |        X         | SIGN_UP  |  X   |   X    |   X   |
-   | api/user          | GET_CURRENT_USER |    X     |  X   |   X    |   X   |
-   | api/user/:id      |     GET_USER     |    X     |  X   |   X    |   X   |
+   | api/user/signup   |        X         |CREATE_USER|  X   |   X    |   X   |
+   | api/user/:id      |     GET_USER     |    X     |  X   |   X    |EDIT_USER|
+   | api/user/:id/interest |    X	 | EDIT_INTEREST |  X   |   X    |   X   |
 
 2. MatchReducer
 
    | API                     |          GET          |      POST       |        PUT        |    DELETE    |    PATCH     |
    | :---------------------- | :-------------------: | :-------------: | :---------------: | :----------: | :----------: |
    | api/match               |           X           |  CREATE_MATCH   |         X         |      X       |      X       |
-   | api/match/:id           |       GET_MATCH       |CHANGE_MATCH_INFO|         X         | DELETE_MATCH |      X       |
+   | api/match/:id           |       GET_MATCH       |EDIT_MATCH|         X         | X |      X       |
    | api/match/:id/join      |           X           |   JOIN_MATCH    |         X         |  QUIT_MATCH  |      X       |
-   | api/match/new           |    GET_NEW_MATCHES    |        X        |         X         |      X       |      X       |
-   | api/match/hot           |    GET_HOT_MATCHES    |        X        |         X         |      X       |      X       |
-   | api/match/recommend/:id | GET_RECOMMEND_MATCHES |        X        |         X         |      X       |      X       |
-   | api/match/search        |   GET_SEARCH_RESULT   |        X        |         X         |      X       |      X       |
+   | api/match/new           |    GET_NEW_MATCH    |        X        |         X         |      X       |      X       |
+   | api/match/hot           |    GET_HOT_MATCH    |        X        |         X         |      X       |      X       |
+   | api/match/recommend/:id | GET_RECOMMEND_MATCH |        X        |         X         |      X       |      X       |
+   | api/match/search        |   SEARCH_MATCH   |        X        |         X         |      X       |      X       |
    | api/match/nlp           |           X           |  SEND_NLP_TEXT  |         X         |      X       |      X       |
 
 
@@ -259,8 +259,8 @@ Below are API endpoints for our application:
 |api/user/signin     |X|Provide an access key|X|X|X|
 |api/user/signout    |X|Discard an access key|X|X|X|
 |api/user/signup     |X|Add a new user|X|X|X|
-|api/user            |Simple info|X|X|X|X|
-|api/user/:id        |User profile in detail|Edit profile|X|X|X|
+|api/user/:id        |Get user detail(profile)|X|X|X|Edit profile|
+|api/user/:id/interest |X|Edit interest|X|X|X|
 |api/match           |X|Create new match|X|X|X|
 |api/match/:id       |Match detail|X|Edit match|Delete match|X|
 |api/match/:id/join  |X|Join match|X|Quit match|X|
@@ -268,8 +268,6 @@ Below are API endpoints for our application:
 |api/match/hot       |Hot matches|X|X|X|X|
 |api/match/recommend |Recommended matches|X|X|X|X|
 |api/match/search    |Search Result|X|X|X|X|
-|api/chat/:id        |External Chatting API|||||
-|api/map             |Google Map API|||||
 |api/match/nlp       |X|Get NLP result|X|X|X|
 
 ***
