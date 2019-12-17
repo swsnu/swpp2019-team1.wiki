@@ -127,29 +127,6 @@ Features for the first iteration(Sprint 2).
   * When the match is finished
   * Then the user sees ‘Rate Matching’ button instead of ‘Enter Chatroom’
 
-### Rate
-* Scenario: A user wants to rate the Match.
-* Acceptance Test:
-  1. Given the user is on the Match detail page
-  2. And the user is an attendee of the Match
-  3. When the user clicks the “Rate” button(1-5 stars) 
-  4. Then the match is rated
-
-### Report a user
-* Scenario: A user wants to report another user who acted inappropriately or maliciously.
-* Acceptance Test:
-  1. Given the user is on the Chatroom page
-  2. When the user clicks malicious user
-  3. Then the action list will pop up.
-  4. When the user clicks the ‘Report’ button
-  5. Then the ‘Report User’ window will pop up.
-  6. When the user fills report detail for the reason in the input box
-  7. And the user clicks the ‘Report’ button
-  8. Then the malicious user is reported.
-* Exceptions: 
-  * When the user does not fill in the report detail
-  * Then the ‘Report’ button will be disabled
-
 ### Calendar
 * Scenario: A user wants to see his/her Matches in a calendar
 * Acceptance Test:
@@ -173,42 +150,9 @@ Features for the first iteration(Sprint 2).
   2. When the user fills out the title form
   3. Then the natural language processing system classifies category, set location and time automatically.
 
-### New attendee notification
-* Scenario: A user gets notification of new attendee on a Match that he hosts
-* Acceptance Test:
-  1. Given the user is a host of the Match
-  2. When a new attendee joined the Match
-  3. Then the host user gets a notification
-
-### Notice by host
-* Scenario: Host posts new notice about his/her matching
-* Acceptance Test:
-  1. Given the user is host of one matching
-  2. And the user is on the detail page of the matching.
-  3. When the user clicks the ‘Notice’ button
-  4. Then ‘Add Notice’ window will pop up
-  5. When the user fills new notification in the input box
-  6. And the user clicks ‘Notice’ button
-  7. Then new notification is added to matching detail page
-  8. And all attendees of this matching get a notification of it.
-
-### Send a direct message
-* Scenario: A user wants to send a message to another user 
-* Acceptance Test:
-  1. Given the user is logged in
-  2. And the user is in the “Profile” page of another user
-  3. When the user clicks “Send a message” button
-  4. And the user fills out the form
-  5. Then the message is sent 
-* Exceptions: 
-  * When the user is not logged in
-  * Then the user cannot see “Send a message” button
-  * When the user does not fill in the blank
-  * Then the “Confirm” button will be disabled
 
 
 ***
 
 ## User Interface Requirements
-![UI1](https://user-images.githubusercontent.com/15064156/68087620-080d8300-fe9b-11e9-952b-44a2585ebf89.png)
-![UI2](https://user-images.githubusercontent.com/15064156/67136309-8a713280-f25f-11e9-9ea9-b7bebee3bc7e.png)
+![ui](https://user-images.githubusercontent.com/15064156/71002408-9031aa00-2122-11ea-83c4-109b6ee28dbb.png)
