@@ -5,8 +5,7 @@ _Rev. 1.0 2019-10-19 - initial version_sprint2 <br>
 _Rev. 1.1 2019-12-17 - Final version
 
 ## System Architecture
-![System Architecture](https://i.imgur.com/IsLZRWk.png)
-![TechStack](https://user-images.githubusercontent.com/15064156/71002400-8f007d00-2122-11ea-941c-21218361937a.png)
+![architecture](https://user-images.githubusercontent.com/14370645/71005246-ae010e00-2126-11ea-8851-cd3214ac3a2a.png)![TechStack](https://user-images.githubusercontent.com/15064156/71002400-8f007d00-2122-11ea-941c-21218361937a.png)
 
 
 ### Model - Django
