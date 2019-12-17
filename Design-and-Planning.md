@@ -2,6 +2,7 @@
 
 ## Document Revision History
 _Rev. 1.0 2019-10-19 - initial version_sprint2
+_Rev. 1.1 2019-12-17 - Final version
 
 ## System Architecture
 ![System Architecture](https://i.imgur.com/IsLZRWk.png)
