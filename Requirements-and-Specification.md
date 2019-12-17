@@ -148,4 +148,5 @@ Features for the first iteration(Sprint 2).
 ***
 
 ## User Interface Requirements
-![ui](https://user-images.githubusercontent.com/15064156/71002408-9031aa00-2122-11ea-83c4-109b6ee28dbb.png)
+![UI1](https://user-images.githubusercontent.com/15064156/66249958-ac09ee80-e776-11e9-8e54-c74975e25c3a.png)
+![UI2](https://user-images.githubusercontent.com/15064156/66249842-b32ffd00-e774-11e9-820f-6362fbea116b.png)
