@@ -2,7 +2,7 @@
 
 ## Document Revision History
 _Rev. 1.0 2019-10-05 - initial version_sprint1  <br>
-_Rev. 1.1 2019-10-19 - Frontend UI changed_sprint2
+_Rev. 1.1 2019-10-19 - Frontend UI changed_sprint2 <br>
 _Rev. 2.0 2019-12-17 - Final
 
 ## Project Abstract
