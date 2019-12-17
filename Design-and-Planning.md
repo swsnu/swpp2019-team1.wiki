@@ -286,6 +286,7 @@ Dependency specifies features that must be implemented before the feature is imp
 | Sign  in                       | Login                       | 2                | 1              | 2,3         | 김기웅       |                                        |                                     |
 | Sign  out                      | -  (Header)                 | 1                | 0.5            | 2,3         | 김대은       |                                        |                                     |
 | Create  a Match                | Create  Match               | 2                | 1              | 2,3         | 옥선교       |                                        |                                     |
+| Edit  a Match                | Edit  Match               | 2                | 1              | 2,3         | 옥선교       |                                        |                                     |
 | Join  a Match                  | Match  Detail               | 2                | 1              | 2,3         | 김대은       |                                        | Create  a Match                     |
 | Search  for a Match            | Search  Match               | 2                | 2              | 3           | 김대은              |                                        | Create  a Match                     |
 | Chat                           | Chatroom                    | 4                | 3              | 4,5         | 제해성        | Chat  API Integration                  | Join  a Match                       |
