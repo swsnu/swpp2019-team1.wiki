@@ -1,11 +1,13 @@
 # Matchmaker Design and Planning Document
 
 ## Document Revision History
-_Rev. 1.0 2019-10-19 - initial version_sprint2
+_Rev. 1.0 2019-10-19 - initial version_sprint2 <br>
 _Rev. 1.1 2019-12-17 - Final version
 
 ## System Architecture
 ![System Architecture](https://i.imgur.com/IsLZRWk.png)
+![TechStack](https://user-images.githubusercontent.com/15064156/71002400-8f007d00-2122-11ea-941c-21218361937a.png)
+
 
 ### Model - Django
 This is Django model diagram. The following diagram was drawn using the **MySQL Workbench**.
@@ -16,6 +18,7 @@ This is Django model diagram. The following diagram was drawn using the **MySQL 
 Brief view relationship is as following
 ![Picture1](https://user-images.githubusercontent.com/15064156/68087620-080d8300-fe9b-11e9-952b-44a2585ebf89.png)
 ![Picture2](https://user-images.githubusercontent.com/15064156/67136309-8a713280-f25f-11e9-9ea9-b7bebee3bc7e.png)
+![ui](https://user-images.githubusercontent.com/15064156/71002408-9031aa00-2122-11ea-83c4-109b6ee28dbb.png)
 
 0. Header
 ​
