@@ -3,6 +3,7 @@
 ## Document Revision History
 _Rev. 1.0 2019-10-05 - initial version_sprint1  <br>
 _Rev. 1.1 2019-10-19 - Frontend UI changed_sprint2
+_Rev. 2.0 2019-12-17 - Final
 
 ## Project Abstract
  &nbsp; Grouping service for random people to gather together. People can meet others using this service and do activities together. Sometimes, we have to find random people. This can happen voluntarily for some people and in some cases, we have to meet random people for different reasons such as a lack of available people. This service fits well for those users. Users can create a “Match” so that they can find people to do activities together and also users can participate in some Matches which are already made. This service also recommends some activities that would match well with the users using preset and ML-based recommendations.  
@@ -59,14 +60,6 @@ Features for the first iteration(Sprint 2).
 * Acceptance Test:
   1. Given the user is logged in
   2. When the user clicks the ‘Logout’ button
-  3. Then the user is logged out
-  4. And the user is redirected to the main page
-
-### Expire login session
-* Scenario: A user does nothing for 24 hours
-* Acceptance Test:
-  1. Given the user is logged in
-  2. When the user does nothing for 24 hours
   3. Then the user is logged out
   4. And the user is redirected to the main page
 
