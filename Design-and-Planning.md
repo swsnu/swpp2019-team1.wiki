@@ -11,7 +11,7 @@ _Rev. 1.1 2019-12-17 - Final version
 
 ### Model - Django
 This is Django model diagram. The following diagram was drawn using the **MySQL Workbench**.
-![ER-Diagram](https://user-images.githubusercontent.com/15064156/67137969-00819380-f278-11e9-8293-1c6874473660.png)
+![ER-Diagram](https://user-images.githubusercontent.com/15064156/71003482-66798280-2124-11ea-9fda-250e88da9aae.png)
 
 
 ### View - React
